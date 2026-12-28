@@ -446,11 +446,17 @@ If you use Teloclip in your work please cite this git repo directly and note the
 
 ## Publications using Teloclip
 
-Teloclip has been used to recover and extend telomeric sequences in a wide variety of taxa, including Algae, Plants, Insects, and Fungi.
+Teloclip has been used to recover and extend telomeric sequences in a wide variety of taxa, including Algae, Plants, Insects, Protists and Fungi.
+
+- Ru, Y., Shen, M., Liu, S., Liu, K., Fang, X., Xiang, Y., Xie, S., Zhang, Q., Qin, L. and Zhao, Q., **2027**. Telomere-to-telomere genome assembly and population resequencing reveal the history of sour orange diversification and the selection during domestication of _Citrus aurantium_ 'Changshanyoucheng'. Industrial Crops and Products, 255, p.124933. 🍊
+
+- Babineau, M., Mercoulia, K., Sait, M., Sumanam, S.B., Harshegyi-Hand, T., Judd, L.M., Sherry, N.L., Lacey, J.A., Koehler, A.V., Wick, R. and Gasser, R.B., **2026**. Reference genomes for Australian _Cryptosporidium hominis_ and _C. parvum_ from humans. bioRxiv, pp.2026-11. 🦠
+
+- Cole, P., **2026**. Identification of Loci and Chromosomal Regions Associated with Sex in the Philippine Delicate Round Herring (_Spratelloides delicatulus_). [Thesis] 🐟
 
 - Li, J., Chen, Z., Li, K., Tan, J., Sun, J., Deng, X.W., Park, Y., He, H., Deng, Y. and Zhang, X., **2026**. Telomere-to-telomere genome assembly and a mutant library empower functional genomics and genetic improvement in _Cucurbita moschata_. Plant Communications, 7(5). 🌱
 
-- Liu, Y., Zhao, L., Zhang, J., Ju, Q., Fan, X., Li, Z., Zhang, X., Liang, X., Ge, F. and Chen, J., **2026**. Gapless genome assembly and evolutionary analysis of Cnidium monnieri (Apiaceae). Genomics Communications, 3(1). 🌱
+- Liu, Y., Zhao, L., Zhang, J., Ju, Q., Fan, X., Li, Z., Zhang, X., Liang, X., Ge, F. and Chen, J., **2026**. Gapless genome assembly and evolutionary analysis of _Cnidium monnieri_ (_Apiaceae_). Genomics Communications, 3(1). 🌱
 
 - He, W., Hu, D., Guo, M., Nie, B., Zhang, G., Jia, Y., Hou, Z., Shu, S., Shao, Y., Simonsen, H.T. and Twamley, A., **2025**. The telomere‐to‐telomere genome of _Sanicula chinensis_ unveils genetic underpinnings of low furanocoumarin diversity and content in one basal lineage of Apiaceae. The Plant Journal, 123(1), p.e70311. 🌱
 
